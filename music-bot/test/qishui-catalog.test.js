@@ -31,7 +31,7 @@ test('anonymous official search preserves exact identifiers and returns metadata
   assert.deepEqual(track, { id, name: '屋顶', artists: '宿涵 / 周杰伦', durationMs: 312999,
     cover: 'https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/cover123', album: '中国好声音', source: 'qishui' });
   assert.equal(calls[0].url.origin, 'https://api.qishui.com');
-  assert.equal(calls[0].url.pathname, '/luna/search/track');
+  assert.equal(calls[0].url.pathname, '/luna/search/all');
   assert.equal(calls[0].url.searchParams.get('q'), '周杰伦');
   assert.equal(calls[0].url.searchParams.get('aid'), '386088');
   assert.equal(calls[0].url.searchParams.get('cursor'), '0');

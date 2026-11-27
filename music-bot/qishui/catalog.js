@@ -6,7 +6,7 @@ const MAX_PAGES = 5;
 const BROWSER_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const WEB_PARAMS = { aid: '386088', device_platform: 'web', channel: 'pc_web' };
 const ENDPOINTS = Object.freeze({
-  search: 'https://api.qishui.com/luna/search/track',
+  search: 'https://api.qishui.com/luna/search/all',
   playlists: 'https://api.qishui.com/luna/search/playlist',
   playlist: 'https://api.qishui.com/luna/pc/playlist/detail',
   track: 'https://beta-luna.douyin.com/luna/h5/seo_track',
