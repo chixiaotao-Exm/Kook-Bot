@@ -1,6 +1,6 @@
 {
   "name": "kook-ops-center", "version": "1.0.0", "private": true,
-  "license": "AGPL-3.0-or-later", "type": "module",
+  "license": "PolyForm-Noncommercial-1.0.0", "type": "module",
   "engines": { "node": ">=22.16" },
   "scripts": { "start": "node --env-file-if-exists=.env src/index.js", "test": "node --test" }
 }
